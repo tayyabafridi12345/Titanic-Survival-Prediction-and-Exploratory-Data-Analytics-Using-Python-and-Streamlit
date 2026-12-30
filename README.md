@@ -1,2 +1,7 @@
-# Titanic-Survival-Prediction-and-Exploratory-Data-Analytics-Using-Python-and-Streamlit
-Titanic Survival Prediction and Exploratory Data Analytics Using Python and Streamlit
+# Titanic survival prediction
+
+```
+pip install -r requirements.txt
+python analysis.py
+streamlit run app.py
+```
